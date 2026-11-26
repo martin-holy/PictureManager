@@ -30,8 +30,6 @@ public partial class App {
 
     await Core.Inst.InitAsync(splashScreen.ProgressMessage, AppDomain.CurrentDomain.BaseDirectory);
 
-    MH.UI.WPF.Utils.Init.SetDialogImplementation();
-
     Core = Core.Inst;
     Ui = new();
 
