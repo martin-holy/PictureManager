@@ -84,6 +84,10 @@ public sealed class CoreUI : ObservableObject, ICoreP {
 
   public IUiMediaPlayer CreatePlayer() => new MH.UI.WPF.Controls.MediaPlayer();
 
+  public void RegisterLocalization() {
+    MH.UI.WPF.Localization.Registration.RegisterAll();
+  }
+
   private static double GetDisplayScale() =>
     Application.Current.MainWindow == null
       ? 1.0
