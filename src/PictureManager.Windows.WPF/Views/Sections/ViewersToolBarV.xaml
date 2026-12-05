@@ -33,7 +33,7 @@
 
     <DataTemplate.Triggers>
       <DataTrigger Binding="{Binding S.Viewer.Current, Source={x:Static pm:App.Core}}" Value="{x:Null}">
-        <Setter TargetName="root" Property="Header" Value="All"/>
+        <Setter TargetName="root" Property="Header" Value="{Binding VM.Viewer.TxtToolBarAll, Source={x:Static pm:App.Core}}"/>
       </DataTrigger>
     </DataTemplate.Triggers>
   </DataTemplate>
