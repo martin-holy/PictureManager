@@ -173,7 +173,7 @@
         Value="{Binding Interval, Mode=TwoWay}">
         <c:PopupSlider.Content>
           <c:IconTextButton
-            ToolTip="{Binding TxtInterval}"
+            ToolTip="{Binding HintInterval}"
             ap:Icon.Data="{StaticResource IconTimer}"
             ap:Text.Text="{Binding Interval, StringFormat={}{0:G2}}"/>
         </c:PopupSlider.Content>
@@ -182,7 +182,7 @@
       <!-- Play Panoramic Images -->
       <CheckBox
         IsChecked="{Binding PlayPanoramicImages}"
-        ToolTip="{Binding TxtPlayPanoramicImages}"
+        ToolTip="{Binding HintPlayPanoramicImages}"
         Margin="2"/>
     </StackPanel>
   </DataTemplate>
