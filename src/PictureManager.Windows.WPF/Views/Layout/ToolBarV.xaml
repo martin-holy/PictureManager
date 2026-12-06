@@ -274,7 +274,7 @@
       <Separator/>
 
       <c:IconToggleButton
-        ToolTip="{Binding TxtExpandToFill}"
+        ToolTip="{Binding HintExpandToFill}"
         ap:Icon.Data="{StaticResource IconExpandRect}"
         IsChecked="{Binding MediaViewer.ExpandToFill}"/>
     </StackPanel>
