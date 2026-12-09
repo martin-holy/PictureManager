@@ -15,29 +15,29 @@
 		<Company>Martin Holý</Company>
 		<Copyright>Martin Holý (2015 - 2026)</Copyright>
 
-		<Version>2.35.0</Version>
+		<Version>2.36.0</Version>
 		<AssemblyVersion>2.0.0.0</AssemblyVersion>
-		<FileVersion>2.35.0.0</FileVersion>
+		<FileVersion>2.36.0.0</FileVersion>
 
 		<ApplicationIcon>modryhory.ico</ApplicationIcon>
 		<AssemblyName>PictureManager</AssemblyName>
 		<BaseOutputPath>C:\Programs\PictureManager</BaseOutputPath><!--this is build output folder-->
   </PropertyGroup>
 
-	<ItemGroup Condition="'$(Configuration)'=='Release'">
-		<PackageReference Include="MH.UI" Version="6.1.0" />
-		<PackageReference Include="MH.UI.WPF" Version="5.1.0" />
-		<PackageReference Include="MH.Utils" Version="5.1.0" />
+	<ItemGroup Condition="'$(Configuration)'=='Release' and '$(UseLocalProjects)'!='true'">
+		<PackageReference Include="MH.UI" Version="6.2.0" />
+		<PackageReference Include="MH.UI.WPF" Version="5.2.0" />
+		<PackageReference Include="MH.Utils" Version="5.3.0" />
 	</ItemGroup>
 
-	<ItemGroup Condition="'$(Configuration)'=='Debug'">
+	<ItemGroup Condition="'$(Configuration)'=='Debug' or '$(UseLocalProjects)'=='true'">
 		<ProjectReference Include="..\..\..\MH.UI\src\MH.UI\MH.UI.csproj" />
 		<ProjectReference Include="..\..\..\MH.UI.WPF\src\MH.UI.WPF\MH.UI.WPF.csproj" />
 		<ProjectReference Include="..\..\..\MH.Utils\src\MH.Utils\MH.Utils.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
-	  <ProjectReference Include="..\..\..\PictureManager.Common\src\PictureManager.Common\PictureManager.Common.csproj" />
+		<ProjectReference Include="..\..\..\PictureManager.Common\src\PictureManager.Common\PictureManager.Common.csproj" />
 	</ItemGroup>
 
   <ItemGroup>
