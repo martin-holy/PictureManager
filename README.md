@@ -4,7 +4,7 @@
 
 The application is also a real-world example of the UI and infrastructure libraries used to build it: [MH.Utils](https://github.com/martin-holy/MH.Utils), [MH.UI](https://github.com/martin-holy/MH.UI) and [MH.UI.WPF](https://github.com/martin-holy/MH.UI.WPF).
 
-[![Windows release](https://img.shields.io/badge/Windows-v2.35.0-blue)](https://github.com/martin-holy/PictureManager/releases/tag/v2.35.0)
+[![Windows release](https://img.shields.io/badge/Windows-v2.36.0-blue)](https://github.com/martin-holy/PictureManager/releases/tag/v2.36.0)
 [![Android release](https://img.shields.io/badge/Android-v1.2.0-blue)](https://github.com/martin-holy/PictureManager/releases/tag/android-v1.2.0)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
@@ -93,7 +93,7 @@ The application is a useful example of these libraries working together in a non
 
 | Platform | Version | Download |
 |---|---:|---|
-| Windows (WPF) | 2.35.0 | [GitHub release](https://github.com/martin-holy/PictureManager/releases/tag/v2.35.0) |
+| Windows (WPF) | 2.36.0 | [GitHub release](https://github.com/martin-holy/PictureManager/releases/tag/v2.36.0) |
 | Android | 1.2.0 | [GitHub release](https://github.com/martin-holy/PictureManager/releases/tag/android-v1.2.0) |
 
 ## Building from source
