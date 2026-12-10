@@ -456,3 +456,4 @@ $RECYCLE.BIN/
 /Flowcharts/.$MediaItem - Delete.drawio.bkp
 *.keystore
 /src/PictureManager.Android/Directory.Build.props
+/build_release_WPF.ps1
