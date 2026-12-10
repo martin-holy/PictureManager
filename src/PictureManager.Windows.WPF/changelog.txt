@@ -3,6 +3,9 @@
 [U] - Update
 [B] - Bug fix
 
+2.36.1(not released):
+	- [B] Segments Drawer: Changes in drawer makes DB modified
+
 2.36.0:
  - [U] 75x faster video metadata reading
  - [N] MediaItem: Read and write of rating, comment, keywords, people and GeoNameId from/to MP4 files
