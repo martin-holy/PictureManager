@@ -7,6 +7,8 @@
 	- [B] Segments Drawer: Changes in drawer makes DB modified
 	- [N] Count of selected items over the Segment, MediaItem, VideoItem and Person thumbnail
 	- [B] Missing translation for Segments.TabName when opened from person before opening MediaItems
+	- [N] Folder menu: Load, append and exclude recursive
+	- [N] Folder keyword menu: Load, append and exclude recursive
 
 2.36.0:
  - [U] 75x faster video metadata reading
