@@ -9,6 +9,7 @@
 	- [B] Missing translation for Segments.TabName when opened from person before opening MediaItems
 	- [N] Folder menu: Load, append and exclude recursive
 	- [N] Folder keyword menu: Load, append and exclude recursive
+	- [N] CollectionView: Position/Count in vertical scroll bar tool tip
 
 2.36.0:
  - [U] 75x faster video metadata reading
